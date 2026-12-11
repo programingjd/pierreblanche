@@ -9,7 +9,6 @@ button, input { font: inherit; color: inherit; }
 button { cursor: pointer; }
 button:disabled { opacity: .35; cursor: default; }
 :focus-visible { outline: 2px solid #fbd178; outline-offset: 2px; }
-.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 [hidden] { display: none !important; }
 
 /* Top bar: title fills the free width up to 80ch, centred; grade on the right. */
@@ -68,8 +67,8 @@ button.icon svg { width: 16px; height: 16px; }
 /* Numbers on the panorama. */
 .pano-number { display: inline-grid; place-items: center; min-width: 24px; height: 24px; padding-inline: 3px; border-radius: 20px;
   border: 2px solid #17241b; box-shadow: 0 0 0 1px #fff; background: #d3f6ad; color: #17241b; font: 900 13px/1 "Barlow", sans-serif; font-variant-numeric: tabular-nums; }
-.pano-number.start { background: #57965c; color: #fff; }
-.pano-number.finish { background: #db5c5c; color: #fff; }
+.pano-number.start { background: #57965c; }
+.pano-number.finish { background: #db5c5c; }
 
 .toast { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); margin: 0; padding: 8px 12px; border-radius: 8px; background: #19221fd0; }
 

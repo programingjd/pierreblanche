@@ -1,0 +1,71 @@
+{
+  "format": "arche-route",
+  "version": 2,
+  "panorama": "holds1.svg",
+  "name": "jaune 1 complète",
+  "grade": "",
+  "marking": "holds",
+  "color": "",
+  "holds": [
+    {
+      "id": "ttrynm",
+      "flag": "start"
+    },
+    {
+      "id": "pxreay",
+      "flag": "start"
+    },
+    {
+      "id": "pbuujh"
+    },
+    {
+      "id": "lgonda"
+    },
+    {
+      "id": "cktdoy"
+    },
+    {
+      "id": "pircjn"
+    },
+    {
+      "id": "bljrfe"
+    },
+    {
+      "id": "wadrej"
+    },
+    {
+      "id": "etdxtk"
+    },
+    {
+      "id": "kevpwa"
+    },
+    {
+      "id": "acbgmp"
+    },
+    {
+      "id": "eeakql"
+    },
+    {
+      "id": "nhtthf"
+    },
+    {
+      "id": "nfzqxb"
+    },
+    {
+      "id": "thvzgk"
+    },
+    {
+      "id": "qpuukh"
+    },
+    {
+      "id": "gunvaa"
+    },
+    {
+      "id": "mfvjjt"
+    },
+    {
+      "id": "mkteod",
+      "flag": "finish"
+    }
+  ]
+}

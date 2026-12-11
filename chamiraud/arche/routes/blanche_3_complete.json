@@ -1,0 +1,93 @@
+{
+  "format": "arche-route",
+  "version": 2,
+  "panorama": "holds1.svg",
+  "name": "Blanche 3 complète",
+  "grade": "",
+  "marking": "holds",
+  "color": "Blanche",
+  "holds": [
+    {
+      "id": "bvcedn",
+      "flag": "start"
+    },
+    {
+      "id": "iojvfe",
+      "flag": "start"
+    },
+    {
+      "id": "whhfjb",
+      "flag": "start"
+    },
+    {
+      "id": "dluzbf"
+    },
+    {
+      "id": "cfbzey"
+    },
+    {
+      "id": "okeuhe"
+    },
+    {
+      "id": "petagi"
+    },
+    {
+      "id": "hnjxll"
+    },
+    {
+      "id": "dkmosx"
+    },
+    {
+      "id": "arsrtq"
+    },
+    {
+      "id": "zdusrt"
+    },
+    {
+      "id": "epozdu"
+    },
+    {
+      "id": "ymijbk"
+    },
+    {
+      "id": "qsjzwy"
+    },
+    {
+      "id": "aoshnp"
+    },
+    {
+      "id": "wvvhzt"
+    },
+    {
+      "id": "nvpylx"
+    },
+    {
+      "id": "ubvmbo"
+    },
+    {
+      "id": "xgniab"
+    },
+    {
+      "id": "qslbko"
+    },
+    {
+      "id": "ovfwkb"
+    },
+    {
+      "id": "nbyvwe"
+    },
+    {
+      "id": "wrixtt"
+    },
+    {
+      "id": "rfefig"
+    },
+    {
+      "id": "vrjycb"
+    },
+    {
+      "id": "vmbdmg",
+      "flag": "finish"
+    }
+  ]
+}

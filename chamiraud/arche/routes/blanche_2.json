@@ -1,0 +1,68 @@
+{
+  "format": "arche-route",
+  "version": 2,
+  "panorama": "holds1.svg",
+  "name": "Blanche 2",
+  "grade": "",
+  "marking": "holds",
+  "color": "Blanche",
+  "holds": [
+    {
+      "id": "vmnjct",
+      "flag": "start"
+    },
+    {
+      "id": "efedwr",
+      "flag": "start"
+    },
+    {
+      "id": "dnvjfi",
+      "flag": "start"
+    },
+    {
+      "id": "lyswki"
+    },
+    {
+      "id": "qnnqqe"
+    },
+    {
+      "id": "bmmtjo"
+    },
+    {
+      "id": "skucfo"
+    },
+    {
+      "id": "drivti"
+    },
+    {
+      "id": "ipuvfw"
+    },
+    {
+      "id": "pkkmio"
+    },
+    {
+      "id": "yrxzdm"
+    },
+    {
+      "id": "muayhb"
+    },
+    {
+      "id": "urxczd"
+    },
+    {
+      "id": "cippjj"
+    },
+    {
+      "id": "mmuawv"
+    },
+    {
+      "id": "ncyids"
+    },
+    {
+      "id": "vrjycb"
+    },
+    {
+      "id": "rfefig"
+    }
+  ]
+}

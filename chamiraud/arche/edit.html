@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arche · éditeur</title>
+  <link rel="stylesheet" href="../../photo-sphere-viewer.css">
+  <link rel="stylesheet" href="../../photo-sphere-viewer-markers.css">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="editor-min.mjs"></script>
+</head>
+<body>
+  <main>
+    <div id="viewer" data-photo="arche1.avif" data-holds="holds1.svg"></div>
+    <header class="topbar">
+      <div class="title">
+        <input id="name" class="field" maxlength="100" autocomplete="off">
+        <div class="marking">
+          <button id="marking" class="icon" data-icon="colors" aria-pressed="false"></button>
+          <input id="color" class="field" maxlength="60" autocomplete="off">
+        </div>
+      </div>
+      <input id="grade" class="field grade" maxlength="5" placeholder="6a+" autocomplete="off">
+    </header>
+    <section id="holds" class="holds">
+      <div class="holds-header">
+        <button id="collapse" class="icon" data-icon="chevronRight" aria-controls="holds" aria-expanded="true"></button>
+        <button id="load" class="icon large" data-icon="open" disabled></button>
+        <button id="clear" class="icon" data-icon="delete" disabled></button>
+        <button id="download" class="icon" data-icon="download" disabled></button>
+        <input id="file" type="file" accept=".json,application/json" hidden>
+      </div>
+      <ol id="steps"></ol>
+      <p id="error" role="alert"></p>
+    </section>
+    <button id="expand" class="icon expand" data-icon="chevronLeft" aria-controls="holds" aria-expanded="false" inert></button>
+  </main>
+</body>
+</html>

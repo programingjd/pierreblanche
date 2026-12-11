@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arche</title>
+<link rel="stylesheet" href="../photo-sphere-viewer.css">
+<link rel="stylesheet" href="../photo-sphere-viewer-markers.css">
+<link rel="stylesheet" href="arche/style.css">
+<script type="module" src="arche/viewer-min.mjs"></script>
+</head>
+<body>
+<main class="route-viewer">
+  <div id="viewer" data-photo="arche1.avif" data-holds="holds1.svg"></div>
+  <header class="topbar">
+    <button id="load" class="icon" data-icon="open" disabled></button>
+    <div class="title"><h1 id="name"></h1><p id="marking" class="marking" hidden></p></div>
+    <span id="grade" class="grade"></span>
+    <input id="file" type="file" accept=".json,application/json" hidden>
+  </header>
+  <p id="error" class="toast" role="alert"></p>
+</main>
+</body>
+</html>

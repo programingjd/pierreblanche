@@ -1,0 +1,50 @@
+{
+  "format": "arche-route",
+  "version": 2,
+  "panorama": "holds1.svg",
+  "name": "Blanche 4 courte",
+  "grade": "",
+  "marking": "holds",
+  "color": "Blanche",
+  "holds": [
+    {
+      "id": "rqryun",
+      "flag": "start"
+    },
+    {
+      "id": "sibcww",
+      "flag": "start"
+    },
+    {
+      "id": "novohv",
+      "flag": "start"
+    },
+    {
+      "id": "djbhog"
+    },
+    {
+      "id": "rfekjj"
+    },
+    {
+      "id": "arsrtq"
+    },
+    {
+      "id": "stuwju"
+    },
+    {
+      "id": "epozdu"
+    },
+    {
+      "id": "ymijbk"
+    },
+    {
+      "id": "tvjvny"
+    },
+    {
+      "id": "ubvmbo"
+    },
+    {
+      "id": "ovfwkb"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+/* Barlow Black is the only face shipped, so every text uses weight 900. */
+@font-face { font-family: "Barlow"; src: url("Barlow-Black.woff2") format("woff2"); font-weight: 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("Barlow-BlackItalic.woff2") format("woff2"); font-weight: 900; font-style: italic; font-display: swap; }
+:root { color-scheme: dark; font-family: "Barlow", sans-serif; font-weight: 900; color: #faf8f3; background: #232927; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+#viewer { position: fixed; inset: 0; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { opacity: .35; cursor: default; }
+:focus-visible { outline: 2px solid #fbd178; outline-offset: 2px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+[hidden] { display: none !important; }
+
+/* Top bar: title fills the free width up to 80ch, centred; grade on the right. */
+.topbar { position: fixed; top: max(12px, env(safe-area-inset-top)); left: max(12px, env(safe-area-inset-left)); right: max(12px, env(safe-area-inset-right));
+  display: flex; align-items: flex-start; gap: 8px; pointer-events: none; font: 900 20px/1.3 "Barlow", sans-serif; }
+.topbar > * { pointer-events: auto; }
+.title { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; pointer-events: none; }
+.title > * { pointer-events: auto; width: 100%; max-width: 80ch; }
+/* Under the name: holds/tape toggle on the left, colour text filling the rest. */
+.marking { display: flex; gap: 6px; }
+.marking .field { flex: 1; min-width: 0; height: 36px; font-size: 16px; }
+.topbar .marking button.icon { width: 36px; height: 36px; flex: none; border: 1px solid #ffffff30; border-radius: 8px; background: #121a17a0; backdrop-filter: blur(6px); }
+.topbar .marking button.icon :is(svg, img) { width: 20px; height: 20px; }
+.field { font: inherit; padding: 6px 10px; border: 1px solid #ffffff30; border-radius: 8px; background: #121a17a0; backdrop-filter: blur(6px); }
+.field::placeholder { color: #ffffff80; }
+input.grade { box-sizing: content-box; width: 5ch; text-align: center; }
+.topbar h1 { margin: 0; font: inherit; line-height: 40px; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.topbar h1, span.grade { text-shadow: 0 0 4px #000, 0 1px 2px #000; }
+span.grade { min-width: 5ch; text-align: right; line-height: 40px; }
+p.marking { margin: -8px 0 0; display: flex; justify-content: center; align-items: center; gap: 6px; font-size: 16px; font-weight: 900; text-shadow: 0 0 4px #000, 0 1px 2px #000; }
+p.marking :is(svg, img) { width: 18px; height: 18px; flex: none; filter: drop-shadow(0 0 2px #000); }
+.topbar button.icon { width: 40px; height: 40px; border: 1px solid #ffffff30; border-radius: 8px; background: #121a17a0; backdrop-filter: blur(6px); }
+.topbar button.icon svg { width: 20px; height: 20px; }
+
+/* Hold list panel. 1lh = one row: buttons are 1lh squares, swatches 2.5lh × 1lh. */
+.holds { position: fixed; right: max(12px, env(safe-area-inset-right)); top: calc(max(12px, env(safe-area-inset-top)) + 98px);
+  max-height: calc(100dvh - 80px); overflow: auto; padding: 8px 10px; border-radius: 10px; background: #19221fab;
+  font-size: 15px; line-height: 26px; }
+.holds.wide { max-height: 50vh; }
+.holds, .expand { transition: transform .25s ease, opacity .25s ease, visibility 0s; }
+.holds.collapsed { transform: translateX(calc(100% + 24px)); opacity: 0; visibility: hidden; transition: transform .25s ease, opacity .25s ease, visibility 0s .25s; }
+button.icon.expand { position: fixed; right: max(12px, env(safe-area-inset-right)); top: calc(max(12px, env(safe-area-inset-top)) + 98px);
+  width: 36px; height: 36px; border-radius: 10px; background: #19221fab; opacity: 0; visibility: hidden; transform: translateX(-12px);
+  transition: transform .25s ease, opacity .25s ease, visibility 0s .25s; }
+button.icon.expand.shown { opacity: 1; visibility: visible; transform: none; transition-delay: .1s, .1s, 0s; }
+button.icon.expand:hover { background: #2b3833d0; }
+button.icon.expand svg { width: 20px; height: 20px; }
+@media (prefers-reduced-motion: reduce) { .holds, .holds.collapsed, button.icon.expand { transition: none; } }
+.holds-header { display: flex; align-items: center; gap: 4px; }
+#clear { margin-left: 1lh; }
+#download { margin-left: auto; }
+button.icon.large { width: 1.5lh; height: 1.5lh; }
+button.icon.large svg { width: 22px; height: 22px; }
+button.icon.flag { color: #6f737a; }
+.holds p { margin: 4px 0 0; max-width: 24ch; font-size: 13px; line-height: 1.4; }
+#error { color: #ffce95; }
+#error:empty { display: none; }
+#steps { list-style: none; margin: 6px 0 0; padding: 0; }
+#steps li { display: flex; align-items: center; gap: .5lh; padding: 2px 0; }
+button.icon { display: grid; place-items: center; width: 1lh; height: 1lh; padding: 0; border: 0; border-radius: 5px; background: transparent; color: #dfe1e5; }
+button.icon:not(:disabled):hover { background: #ffffff26; }
+button.icon svg { width: 16px; height: 16px; }
+.swatch { display: grid; place-items: center; width: 2.5lh; height: 1lh; padding: 0; border: 1px solid #ffffff60; border-radius: 4px;
+  color: #000; font-weight: 900; font-family: "Barlow", sans-serif; font-variant-numeric: tabular-nums; -webkit-text-stroke: .075em #fff; paint-order: stroke fill; }
+
+/* Numbers on the panorama. */
+.pano-number { display: inline-grid; place-items: center; min-width: 24px; height: 24px; padding-inline: 3px; border-radius: 20px;
+  border: 2px solid #17241b; box-shadow: 0 0 0 1px #fff; background: #d3f6ad; color: #17241b; font: 900 13px/1 "Barlow", sans-serif; font-variant-numeric: tabular-nums; }
+.pano-number.start { background: #57965c; color: #fff; }
+.pano-number.finish { background: #db5c5c; color: #fff; }
+
+.toast { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); margin: 0; padding: 8px 12px; border-radius: 8px; background: #19221fd0; }
+
+/* Touch screens: everything in the hold panel 25% larger. */
+@media (pointer: coarse), (max-width: 700px) {
+  /* zoom also scales the height limits, so divide them back. */
+  .holds { zoom: 1.25; max-height: calc((100dvh - 100px) / 1.25); }
+  .holds.wide { max-height: calc(50vh / 1.25); }
+  button.icon.expand { zoom: 1.25; }
+}
+
+/* Viewer: route names next to their first hold, with a leader line. */
+.route-label { position: relative; width: 0; height: 0; }
+.route-label .leader { position: absolute; left: 0; top: 0; width: 1px; height: 1px; overflow: visible; pointer-events: none; }
+.route-label line { stroke: var(--c); stroke-width: 2; stroke-linecap: round; filter: drop-shadow(0 0 1px #000); }
+.route-name { position: absolute; left: 0; top: 0; padding: 1px 5px; border: 0; border-radius: 6px; background: none;
+  color: var(--c); font: 900 15px/1.2 "Barlow", sans-serif; text-align: center; white-space: nowrap;
+  text-shadow: 0 0 3px #000, 0 0 2px #000, 0 1px 2px #000; }
+.route-name:hover, .route-name.selected { background: #121a17c0; }
+.route-name.selected { box-shadow: 0 0 0 2px var(--c); }
+.route-viewer .pano-number { opacity: .5; }
+.has-selection .route-name:not(.selected) { opacity: .75; }
+/* PSV 5.8: the (unused) CSS3D marker layer covers the panorama and swallows clicks on holds. */
+.psv-markers-css3d-container { pointer-events: none; }

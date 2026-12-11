@@ -1,0 +1,49 @@
+{
+  "format": "arche-route",
+  "version": 2,
+  "panorama": "holds1.svg",
+  "name": "Jaune 1 version courte",
+  "grade": "",
+  "marking": "holds",
+  "color": "Jaune",
+  "holds": [
+    {
+      "id": "ttrynm",
+      "flag": "start"
+    },
+    {
+      "id": "pxreay",
+      "flag": "start"
+    },
+    {
+      "id": "lgonda"
+    },
+    {
+      "id": "pbuujh"
+    },
+    {
+      "id": "cktdoy"
+    },
+    {
+      "id": "pircjn"
+    },
+    {
+      "id": "bljrfe"
+    },
+    {
+      "id": "wadrej"
+    },
+    {
+      "id": "etdxtk"
+    },
+    {
+      "id": "kevpwa"
+    },
+    {
+      "id": "eeakql"
+    },
+    {
+      "id": "acbgmp"
+    }
+  ]
+}

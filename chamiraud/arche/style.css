@@ -89,7 +89,6 @@ button.icon svg { width: 16px; height: 16px; }
   text-shadow: 0 0 3px #000, 0 0 2px #000, 0 1px 2px #000; }
 .route-name:hover, .route-name.selected { background: #121a17c0; }
 .route-name.selected { box-shadow: 0 0 0 2px var(--c); }
-.route-viewer .pano-number { opacity: .5; }
 .has-selection .route-name:not(.selected) { opacity: .75; }
 /* PSV 5.8: the (unused) CSS3D marker layer covers the panorama and swallows clicks on holds. */
 .psv-markers-css3d-container { pointer-events: none; }

@@ -1,0 +1,84 @@
+{
+  "format": "arche-route",
+  "version": 2,
+  "panorama": "holds1.svg",
+  "name": "Violette 1 complète",
+  "grade": "",
+  "marking": "holds",
+  "color": "Violette",
+  "holds": [
+    {
+      "id": "dbdvpz",
+      "flag": "start"
+    },
+    {
+      "id": "fxzymu",
+      "flag": "start"
+    },
+    {
+      "id": "knmdtu",
+      "flag": "start"
+    },
+    {
+      "id": "gxvuet"
+    },
+    {
+      "id": "hgwicc"
+    },
+    {
+      "id": "ookqco"
+    },
+    {
+      "id": "enmxlb"
+    },
+    {
+      "id": "psbzfr"
+    },
+    {
+      "id": "eadwcd"
+    },
+    {
+      "id": "jynvac"
+    },
+    {
+      "id": "servdl"
+    },
+    {
+      "id": "mdyhjo"
+    },
+    {
+      "id": "dohopj"
+    },
+    {
+      "id": "gfhfxb"
+    },
+    {
+      "id": "kyragb"
+    },
+    {
+      "id": "aivjkj"
+    },
+    {
+      "id": "azlyfv"
+    },
+    {
+      "id": "lzuvmb"
+    },
+    {
+      "id": "vqscne"
+    },
+    {
+      "id": "arbxys"
+    },
+    {
+      "id": "fqmikp"
+    },
+    {
+      "id": "urkmek"
+    },
+    {
+      "id": "gqrxfp",
+      "flag": "finish"
+    }
+  ]
+}

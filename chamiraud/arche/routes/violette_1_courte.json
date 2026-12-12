@@ -1,0 +1,47 @@
+{
+  "format": "arche-route",
+  "version": 2,
+  "panorama": "holds1.svg",
+  "name": "Violette 1 courte",
+  "grade": "",
+  "marking": "holds",
+  "color": "Violette",
+  "holds": [
+    {
+      "id": "dbdvpz",
+      "flag": "start"
+    },
+    {
+      "id": "fxzymu",
+      "flag": "start"
+    },
+    {
+      "id": "knmdtu",
+      "flag": "start"
+    },
+    {
+      "id": "gxvuet"
+    },
+    {
+      "id": "hgwicc"
+    },
+    {
+      "id": "ookqco"
+    },
+    {
+      "id": "enmxlb"
+    },
+    {
+      "id": "psbzfr"
+    },
+    {
+      "id": "eadwcd"
+    },
+    {
+      "id": "jynvac"
+    },
+    {
+      "id": "servdl"
+    }
+  ]
+}
